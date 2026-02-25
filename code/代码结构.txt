@@ -1,0 +1,16 @@
+初始化  -  Init
+图像处理 - imgproc{
+                 -二值化（把除255之外的置0）
+                 -找坐标
+                 -中心点
+                 }
+PID - Pid{
+          -图像外环，电机内环                 
+          -舵机PD
+          }
+控制 - Control{
+              -舵机
+              -电机
+              }
+编码器 - encoder      
+Debug - Debug
